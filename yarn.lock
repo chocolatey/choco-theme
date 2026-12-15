@@ -420,7 +420,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@azure/identity@npm:^4.13.1":
+"@azure/identity@npm:^4.14.1":
   version: 4.14.1
   resolution: "@azure/identity@npm:4.14.1"
   dependencies:
@@ -2009,13 +2009,6 @@ __metadata:
   version: 1.6.0
   resolution: "@jridgewell/sourcemap-codec@npm:1.6.0"
   checksum: 10c0/b5be700e45a775f218589c3466c4ffea630582b4988657652da464e5ab8a7d18bf928ee4fd2363fb346ede4bea9c6ff0bae05a538358c4565ece6199531b5f72
-  languageName: node
-  linkType: hard
-
-"@js-joda/core@npm:^6.0.1":
-  version: 6.3.2
-  resolution: "@js-joda/core@npm:6.3.2"
-  checksum: 10c0/6717d272c292e681d9090ac5694bbee1b24d6f43d21f5bab744a6cd17df90828e2a724d1295d8a6ae3e4aa92d3631fc7a2d6ae678819f6d64e8645a839194b1d
   languageName: node
   linkType: hard
 
@@ -11660,19 +11653,18 @@ __metadata:
   linkType: hard
 
 "tedious@npm:^19.2.2 || ^20.0.0":
-  version: 20.3.9
-  resolution: "tedious@npm:20.3.9"
+  version: 20.5.0
+  resolution: "tedious@npm:20.5.0"
   dependencies:
     "@azure/core-auth": "npm:^1.10.1"
-    "@azure/identity": "npm:^4.13.1"
+    "@azure/identity": "npm:^4.14.1"
     "@azure/keyvault-keys": "npm:^4.10.2"
-    "@js-joda/core": "npm:^6.0.1"
     "@types/node": "npm:>=22"
     bl: "npm:^6.1.4"
     iconv-lite: "npm:^0.7.0"
     js-md4: "npm:^0.3.2"
     native-duplexpair: "npm:^1.0.0"
-  checksum: 10c0/d167a1aa9a6752fe30fe5b353817ce2e1cf16452d7cbd579035941c487e719086a9f671d73aa4fb0a503d433772f647afa6b1d76f73f6e49ece8fab4de94ed90
+  checksum: 10c0/e0821bff7664f0a4d188ba862ae6a7ceddbc45bf34901e5147ef9d9f388d27612b7b0af421c61dd901859d83aa37e3f96dfa2a0d73c46fa8ba098c8ecf4f516d
   languageName: node
   linkType: hard
 
