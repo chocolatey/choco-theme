@@ -4,7 +4,7 @@
     "link": "https://github.com/chocolatey/choco-theme/blob/main/packages/ccm",
     "licenseLink": "https://github.com/chocolatey/choco-theme/blob/main/packages/ccm/LICENSE",
     "licenseName": "LICENSE",
-    "version": "2.14.1",
+    "version": "2.18.0",
     "dependencies": [
         {
             "name": "@eonasdan/tempus-dominus",
@@ -144,6 +144,18 @@
                 {
                     "type": "Apache-2.0",
                     "link": "https://github.com/krisk/Fuse/blob/aae48f51475284f97d47c0d16b1aaa7ef7f910b1/LICENSE",
+                    "name": "LICENSE"
+                }
+            ]
+        },
+        {
+            "name": "intl-tel-input",
+            "link": "https://github.com/jackocnr/intl-tel-input",
+            "version": "29.5.13",
+            "licenses": [
+                {
+                    "type": "MIT",
+                    "link": "https://github.com/jackocnr/intl-tel-input/blob/c6d4494f9e4ad6e64bb4b0a28482032b6206af5d/LICENSE",
                     "name": "LICENSE"
                 }
             ]

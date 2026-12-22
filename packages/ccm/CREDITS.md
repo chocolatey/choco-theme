@@ -1,4 +1,4 @@
-<img alt="Chocolatey logo" width="260" style="margin-right: 1rem;" src="https://img.chocolatey.org/logos/chocolatey.png"> <img alt="Chocolatey icon logo" width="200" src="https://img.chocolatey.org/logos/chocolatey-icon.png">
+<img alt="Chocolatey logo" width="260" style="margin-right: 1rem;" src="https://img.chocolatey.org/logos/chocolatey.png"><img alt="Chocolatey icon logo" width="200" src="https://img.chocolatey.org/logos/chocolatey-icon.png">
 
 # @chocolatey-software/ccm Third Party Licenses
 
@@ -29,6 +29,7 @@ Chocolatey uses a number of 3rd party components. Their details are below.
     * [cropperjs@1.6.2](#cropperjs162)
     * [datatables.net-bs5@2.3.8](#datatablesnet-bs5238)
     * [datatables.net-dt@2.3.8](#datatablesnet-dt238)
+    * [intl-tel-input@29.5.13](#intl-tel-input29513)
     * [jquery@3.7.1](#jquery371)
     * [jquery-serializejson@3.2.1](#jquery-serializejson321)
     * [jquery-validation@1.21.0](#jquery-validation1210)
@@ -718,7 +719,7 @@ Chocolatey Open Source components fall under the [Apache v2.0 license](https://w
 https://www.apache.org/licenses/LICENSE-2.0
 ```
 
-* [@chocolatey-software/ccm](https://github.com/chocolatey/choco-theme/blob/main/packages/ccm) - [License terms.](https://github.com/chocolatey/choco-theme/blob/main/packages/ccm/LICENSE)
+* [@chocolatey-software/ccm](https://github.com/chocolatey/choco-theme/blob/main/packages/ccm) -[License terms.](https://github.com/chocolatey/choco-theme/blob/main/packages/ccm/LICENSE)
 
 ## @chocolatey-software/ccm
 
@@ -726,71 +727,75 @@ https://www.apache.org/licenses/LICENSE-2.0
 
 #### fuse.js@7.3.0
 
-[fuse.js](https://github.com/krisk/Fuse) - [License terms.](https://github.com/krisk/Fuse/blob/aae48f51475284f97d47c0d16b1aaa7ef7f910b1/LICENSE)
+[fuse.js](https://github.com/krisk/Fuse) -[License terms.](https://github.com/krisk/Fuse/blob/aae48f51475284f97d47c0d16b1aaa7ef7f910b1/LICENSE)
 
 ### Attribution 4.0 International License
 
 #### @fortawesome/fontawesome-free@7.2.0
 
-[@fortawesome/fontawesome-free](https://github.com/FortAwesome/Font-Awesome) - [License terms.](https://github.com/FortAwesome/Font-Awesome/blob/337dd2045d5621ce0f8567c33c256f3dedeed55d/LICENSE.txt)
+[@fortawesome/fontawesome-free](https://github.com/FortAwesome/Font-Awesome) -[License terms.](https://github.com/FortAwesome/Font-Awesome/blob/337dd2045d5621ce0f8567c33c256f3dedeed55d/LICENSE.txt)
 
 ### MIT License
 
 #### @eonasdan/tempus-dominus@v6.10.4
 
-[@eonasdan/tempus-dominus](https://github.com/Eonasdan/tempus-dominus) - [License terms.](https://github.com/Eonasdan/tempus-dominus/blob/5a81b754dd37925a83c28762ff1afb3b53114bfd/LICENSE)
+[@eonasdan/tempus-dominus](https://github.com/Eonasdan/tempus-dominus) -[License terms.](https://github.com/Eonasdan/tempus-dominus/blob/5a81b754dd37925a83c28762ff1afb3b53114bfd/LICENSE)
 
 #### @fortawesome/fontawesome-free@7.2.0
 
-[@fortawesome/fontawesome-free](https://github.com/FortAwesome/Font-Awesome) - [License terms.](https://github.com/FortAwesome/Font-Awesome/blob/337dd2045d5621ce0f8567c33c256f3dedeed55d/LICENSE.txt)
+[@fortawesome/fontawesome-free](https://github.com/FortAwesome/Font-Awesome) -[License terms.](https://github.com/FortAwesome/Font-Awesome/blob/337dd2045d5621ce0f8567c33c256f3dedeed55d/LICENSE.txt)
 
 #### @microsoft/signalr@9.0.6
 
-[@microsoft/signalr](https://github.com/dotnet/aspnetcore) - [License terms.](https://github.com/dotnet/aspnetcore/blob/379bfc7b2559e7cc9f42f997a497b2f2dd8e12d2/LICENSE.txt)
+[@microsoft/signalr](https://github.com/dotnet/aspnetcore) -[License terms.](https://github.com/dotnet/aspnetcore/blob/379bfc7b2559e7cc9f42f997a497b2f2dd8e12d2/LICENSE.txt)
 
 #### @popperjs/core@2.11.8
 
-[@popperjs/core](https://github.com/popperjs/popper-core) - [License terms.](https://github.com/floating-ui/floating-ui/blob/92195083958c9496988ed4526b82b75b7256b5a4/LICENSE.md)
+[@popperjs/core](https://github.com/popperjs/popper-core) -[License terms.](https://github.com/floating-ui/floating-ui/blob/92195083958c9496988ed4526b82b75b7256b5a4/LICENSE.md)
 
 #### abp-web-resources@6.1.0
 
-[abp-web-resources](https://github.com/aspnetboilerplate/bower-abp-resources) - [License terms.](https://github.com/aspnetboilerplate/bower-abp-resources/blob/8084a3756221b966693d17458faca7f8e8ebdcd0/LICENSE)
+[abp-web-resources](https://github.com/aspnetboilerplate/bower-abp-resources) -[License terms.](https://github.com/aspnetboilerplate/bower-abp-resources/blob/8084a3756221b966693d17458faca7f8e8ebdcd0/LICENSE)
 
 #### bootstrap@5.3.8
 
-[bootstrap](https://github.com/twbs/bootstrap) - [License terms.](https://github.com/twbs/bootstrap/blob/25aa8cc0b32f0d1a54be575347e6d84b70b1acd7/LICENSE)
+[bootstrap](https://github.com/twbs/bootstrap) -[License terms.](https://github.com/twbs/bootstrap/blob/25aa8cc0b32f0d1a54be575347e6d84b70b1acd7/LICENSE)
 
 #### clipboard@2.0.11
 
-[clipboard](https://github.com/zenorocha/clipboard.js) - [License terms.](https://github.com/zenorocha/clipboard.js/blob/2b2f9eef6fd1cf951612740e16e422db2848c00a/LICENSE)
+[clipboard](https://github.com/zenorocha/clipboard.js) -[License terms.](https://github.com/zenorocha/clipboard.js/blob/2b2f9eef6fd1cf951612740e16e422db2848c00a/LICENSE)
 
 #### cropperjs@1.6.2
 
-[cropperjs](https://github.com/fengyuanchen/cropperjs) - [License terms.](https://github.com/fengyuanchen/cropperjs/blob/da3f6f7d4b9c29c7234ddf114c71a27a269855f0/LICENSE)
+[cropperjs](https://github.com/fengyuanchen/cropperjs) -[License terms.](https://github.com/fengyuanchen/cropperjs/blob/da3f6f7d4b9c29c7234ddf114c71a27a269855f0/LICENSE)
 
 #### datatables.net-bs5@2.3.8
 
-[datatables.net-bs5](https://github.com/DataTables/Dist-DataTables-Bootstrap5) - [License terms.](https://github.com/DataTables/Dist-DataTables-Bootstrap5/blob/fb6bb07ee24644ecefcd5e794c47157e343ef300/License.txt)
+[datatables.net-bs5](https://github.com/DataTables/Dist-DataTables-Bootstrap5) -[License terms.](https://github.com/DataTables/Dist-DataTables-Bootstrap5/blob/fb6bb07ee24644ecefcd5e794c47157e343ef300/License.txt)
 
 #### datatables.net-dt@2.3.8
 
-[datatables.net-dt](https://github.com/DataTables/Dist-DataTables-DataTables) - [License terms.](https://github.com/DataTables/Dist-DataTables-DataTables/blob/abd021d271654c89f2a0ac8876b08cb3fcf533fd/License.txt)
+[datatables.net-dt](https://github.com/DataTables/Dist-DataTables-DataTables) -[License terms.](https://github.com/DataTables/Dist-DataTables-DataTables/blob/abd021d271654c89f2a0ac8876b08cb3fcf533fd/License.txt)
+
+#### intl-tel-input@29.5.13
+
+[intl-tel-input](https://github.com/jackocnr/intl-tel-input) -[License terms.](https://github.com/jackocnr/intl-tel-input/blob/c6d4494f9e4ad6e64bb4b0a28482032b6206af5d/LICENSE)
 
 #### jquery@3.7.1
 
-[jquery](https://github.com/jquery/jquery) - [License terms.](https://github.com/jquery/jquery/blob/f79d5f1a337528940ab7029d4f8bbba72326f269/LICENSE.txt)
+[jquery](https://github.com/jquery/jquery) -[License terms.](https://github.com/jquery/jquery/blob/f79d5f1a337528940ab7029d4f8bbba72326f269/LICENSE.txt)
 
 #### jquery-serializejson@3.2.1
 
-[jquery-serializejson](https://github.com/marioizquierdo/jquery.serializeJSON) - [License terms.](https://github.com/marioizquierdo/jquery.serializeJSON/blob/54b151140878253ab1a2a1f5c6a40e0e56d63af7/LICENSE.txt)
+[jquery-serializejson](https://github.com/marioizquierdo/jquery.serializeJSON) -[License terms.](https://github.com/marioizquierdo/jquery.serializeJSON/blob/54b151140878253ab1a2a1f5c6a40e0e56d63af7/LICENSE.txt)
 
 #### jquery-validation@1.21.0
 
-[jquery-validation](https://github.com/jquery-validation/jquery-validation) - [License terms.](https://github.com/jquery-validation/jquery-validation/blob/b4f8d54633adb224457790d2bd48673d0cd984b4/LICENSE.md)
+[jquery-validation](https://github.com/jquery-validation/jquery-validation) -[License terms.](https://github.com/jquery-validation/jquery-validation/blob/b4f8d54633adb224457790d2bd48673d0cd984b4/LICENSE.md)
 
 #### luxon@3.7.2
 
-[luxon](https://github.com/moment/luxon) - [License terms.](https://github.com/moment/luxon/blob/4262a38ded7762e22608a9feb9f117b40d338ced/LICENSE.md)
+[luxon](https://github.com/moment/luxon) -[License terms.](https://github.com/moment/luxon/blob/4262a38ded7762e22608a9feb9f117b40d338ced/LICENSE.md)
 
 #### moment@2.31.0
 
@@ -798,38 +803,38 @@ https://www.apache.org/licenses/LICENSE-2.0
 
 #### moment-timezone@0.6.2
 
-[moment-timezone](https://github.com/moment/moment-timezone) - [License terms.](https://github.com/moment/moment-timezone/blob/466c8906ddb72a8cebaaa357542a7784e689c079/LICENSE)
+[moment-timezone](https://github.com/moment/moment-timezone) -[License terms.](https://github.com/moment/moment-timezone/blob/466c8906ddb72a8cebaaa357542a7784e689c079/LICENSE)
 
 #### mustache@4.2.0
 
-[mustache](https://github.com/janl/mustache.js) - [License terms.](https://github.com/janl/mustache.js/blob/bd29972ab8a0f4c592f35483615ab9a274396300/LICENSE)
+[mustache](https://github.com/janl/mustache.js) -[License terms.](https://github.com/janl/mustache.js/blob/bd29972ab8a0f4c592f35483615ab9a274396300/LICENSE)
 
 #### prismjs@1.30.0
 
-[prismjs](https://github.com/PrismJS/prism) - [License terms.](https://github.com/PrismJS/prism/blob/76dde18a575831c91491895193f56081ac08b0c5/LICENSE)
+[prismjs](https://github.com/PrismJS/prism) -[License terms.](https://github.com/PrismJS/prism/blob/76dde18a575831c91491895193f56081ac08b0c5/LICENSE)
 
 #### sortablejs@1.15.7
 
-[sortablejs](https://github.com/SortableJS/Sortable) - [License terms.](https://github.com/SortableJS/Sortable/blob/031649b8116565e02419e8aa2d252d7d8c82b9da/LICENSE)
+[sortablejs](https://github.com/SortableJS/Sortable) -[License terms.](https://github.com/SortableJS/Sortable/blob/031649b8116565e02419e8aa2d252d7d8c82b9da/LICENSE)
 
 #### spin.js@4.1.2
 
-[spin.js](https://github.com/fgnass/spin.js) - [License terms.](https://github.com/fgnass/spin.js/blob/653e79c5ef1f068e5a1a31da5b79b6d1e1b1674d/LICENSE.md)
+[spin.js](https://github.com/fgnass/spin.js) -[License terms.](https://github.com/fgnass/spin.js/blob/653e79c5ef1f068e5a1a31da5b79b6d1e1b1674d/LICENSE.md)
 
 #### sweetalert2@11.26.24
 
-[sweetalert2](https://github.com/sweetalert2/sweetalert2) - [License terms.](https://github.com/sweetalert2/sweetalert2/blob/b3b27fd7bf6dd3359249b52fd690bd732a2d11f2/LICENSE)
+[sweetalert2](https://github.com/sweetalert2/sweetalert2) -[License terms.](https://github.com/sweetalert2/sweetalert2/blob/b3b27fd7bf6dd3359249b52fd690bd732a2d11f2/LICENSE)
 
 #### timeago@1.6.7
 
-[timeago](https://github.com/rmm5t/jquery-timeago) - [License terms.](https://github.com/rmm5t/jquery-timeago/blob/48fdda3ca724dcd655e8e990f6d7fbd203718905/LICENSE.txt)
+[timeago](https://github.com/rmm5t/jquery-timeago) -[License terms.](https://github.com/rmm5t/jquery-timeago/blob/48fdda3ca724dcd655e8e990f6d7fbd203718905/LICENSE.txt)
 
 #### underscore@1.13.8
 
-[underscore](https://github.com/jashkenas/underscore) - [License terms.](https://github.com/jashkenas/underscore/blob/9374840c22e348083d0d072f30dc980622523259/LICENSE)
+[underscore](https://github.com/jashkenas/underscore) -[License terms.](https://github.com/jashkenas/underscore/blob/9374840c22e348083d0d072f30dc980622523259/LICENSE)
 
 ### SIL OPEN FONT 1.1 LICENSE
 
 #### @fortawesome/fontawesome-free@7.2.0
 
-[@fortawesome/fontawesome-free](https://github.com/FortAwesome/Font-Awesome) - [License terms.](https://github.com/FortAwesome/Font-Awesome/blob/337dd2045d5621ce0f8567c33c256f3dedeed55d/LICENSE.txt)
+[@fortawesome/fontawesome-free](https://github.com/FortAwesome/Font-Awesome) -[License terms.](https://github.com/FortAwesome/Font-Awesome/blob/337dd2045d5621ce0f8567c33c256f3dedeed55d/LICENSE.txt)
