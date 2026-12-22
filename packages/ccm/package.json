@@ -29,6 +29,7 @@
         "datatables.net-bs5": "^2.3.8",
         "datatables.net-dt": "^2.3.8",
         "fuse.js": "^7.3.0",
+        "intl-tel-input": "^29.5.13",
         "jquery": "^3.7.1",
         "jquery-serializejson": "^3.2.1",
         "jquery-validation": "1.21.0",

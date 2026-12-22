@@ -95,10 +95,19 @@ packageNamesRequested.forEach(async workspace => {
         // Compile SASS
         const tempusDominusFile = compileSass('tempus-dominus.scss', 'src/scss/packages/ccm/');
         const vendorsFile = compileSass('vendors.scss', 'src/scss/packages/ccm/');
+        const intlTelInputFile = compileSass('intl-tel-input.scss', 'src/scss/packages/ccm/');
 
         // Output CSS
         await outputAndMinifyCss('tempus-dominus', workspace, tempusDominusFile);
         await outputAndMinifyCss('vendors', workspace, vendorsFile);
+        await outputAndMinifyCss('intl-tel-input', workspace, intlTelInputFile);
+
+        // The intl-tel-input flags are referenced relative to its stylesheet, as flags/flags.webp
+        fs.cpSync('node_modules/intl-tel-input/dist/img/', path.join('packages', workspace, 'dist', 'css', 'flags'), {
+            recursive: true,
+            force: true,
+            filter: source => !source.endsWith('.png')
+        });
     }
 
     if (repositoryInfo.name === repositoryConfig.org.name) {
