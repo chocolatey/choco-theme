@@ -817,6 +817,7 @@ __metadata:
     datatables.net-bs5: "npm:^2.3.8"
     datatables.net-dt: "npm:^2.3.8"
     fuse.js: "npm:^7.3.0"
+    intl-tel-input: "npm:^29.5.13"
     jquery: "npm:^3.7.1"
     jquery-serializejson: "npm:^3.2.1"
     jquery-validation: "npm:1.21.0"
@@ -7383,6 +7384,13 @@ __metadata:
   version: 1.0.1
   resolution: "internmap@npm:1.0.1"
   checksum: 10c0/60942be815ca19da643b6d4f23bd0bf4e8c97abbd080fb963fe67583b60bdfb3530448ad4486bae40810e92317bded9995cc31411218acc750d72cd4e8646eee
+  languageName: node
+  linkType: hard
+
+"intl-tel-input@npm:^29.5.13":
+  version: 29.5.13
+  resolution: "intl-tel-input@npm:29.5.13"
+  checksum: 10c0/fadc052647a06ac07a853730ee94d99fbbc69381a99f461cd333857909f513a140ea965e7b2ccb01d55f107e0132c468fca54ba331484ed5244652902e118363
   languageName: node
   linkType: hard
 
